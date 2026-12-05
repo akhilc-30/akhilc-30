@@ -1,4 +1,3 @@
-
 <!-- PROFILE HEADER -->
 
 <div align="center">
@@ -15,8 +14,26 @@
 
 <h3>Cybersecurity | Offensive &amp; Defensive Security</h3>
 
+<!-- PROFILE LINKS -->
+
 <a href="https://github.com/akhilc-30">
-<img src="https://img.shields.io/badge/GitHub-akhilc--30-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub"/>
+</a>
+
+<a href="https://portswigger.net/">
+<img src="https://img.shields.io/badge/PortSwigger_Academy-FF6633?style=for-the-badge&amp;logo=portswigger&amp;logoColor=white" alt="PortSwigger Academy"/>
+</a>
+
+<a href="https://profile.hackthebox.com/profile/01a1ab09-4804-70f6-8711-0a1fb74d571c">
+<img src="https://img.shields.io/badge/Hack_The_Box-9FEF00?style=for-the-badge&amp;logo=hackthebox&amp;logoColor=black" alt="Hack The Box"/>
+</a>
+
+<a href="https://tryhackme.com/p/akhilc2004">
+<img src="https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&amp;logo=tryhackme&amp;logoColor=white" alt="TryHackMe"/>
+</a>
+
+<a href="mailto:akhilc2004@gmail.com">
+<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email"/>
 </a>
 
 <br/><br/>
