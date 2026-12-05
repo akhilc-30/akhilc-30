@@ -1,27 +1,36 @@
 
-<!-- PROFILE BANNER -->
+<!-- PROFILE HEADER -->
 
 <div align="center">
 
-<h1 style="color:#39FF88;">AKHIL C</h1>
+<!-- TOP ANIMATED BANNER -->
 
-<h3>Cybersecurity Enthusiast | Offensive &amp; Defensive Security</h3>
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0D1117,100:008F39&amp;height=180&amp;section=header&amp;text=AKHIL%20C&amp;fontSize=45&amp;fontColor=39FF88&amp;animation=fadeIn&amp;fontAlignY=38" width="100%" alt="Akhil C"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=21&amp;pause=1000&amp;color=39FF88&amp;center=true&amp;vCenter=true&amp;width=750&amp;lines=Cybersecurity+Enthusiast;Ethical+Hacking+%26+Penetration+Testing;SOC+%7C+SIEM+%7C+Threat+Detection;Android+Application+Security;Learn.+Analyse.+Detect.+Defend." alt="Cybersecurity Typing Animation"/>
+<!-- CHANGING TEXT -->
 
-<br/><br/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=20&amp;duration=2500&amp;pause=700&amp;color=39FF88&amp;center=true&amp;vCenter=true&amp;width=800&amp;height=65&amp;lines=Cybersecurity+Enthusiast;Ethical+Hacking+%26+Penetration+Testing;Red+Team+%7C+Blue+Team;SOC+%7C+SIEM+%7C+Threat+Detection;Android+Application+Security" alt="Animated Cybersecurity Text"/>
 
-<img src="https://komarev.com/ghpvc/?username=akhilc-30&amp;label=PROFILE%20VIEWS&amp;color=008f39&amp;style=flat-square" alt="Profile Views"/>
+<br/>
 
-<br/><br/>
+<h3>Cybersecurity | Offensive &amp; Defensive Security</h3>
 
 <a href="https://github.com/akhilc-30">
 <img src="https://img.shields.io/badge/GitHub-akhilc--30-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub"/>
 </a>
 
+<br/><br/>
+
+<!-- BOTTOM ANIMATED BANNER -->
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=17&amp;duration=2500&amp;pause=700&amp;color=39FF88&amp;center=true&amp;vCenter=true&amp;width=800&amp;height=55&amp;lines=THINK+LIKE+AN+ATTACKER;DEFEND+LIKE+A+GUARDIAN;LEARN.+ANALYSE.+DETECT.+DEFEND.;SECURITY+IS+A+CONTINUOUS+PROCESS." alt="Bottom Animated Banner"/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:008F39,100:0D1117&amp;height=110&amp;section=footer" width="100%" alt="Footer Banner"/>
+
 </div>
 
 ---
+
 
 
 ## 👨‍💻 About Me
