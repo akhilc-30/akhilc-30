@@ -91,19 +91,7 @@ My interests cover both offensive and defensive security, from penetration testi
 <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&amp;logo=linux&amp;logoColor=black" alt="Linux"/>
 <img src="https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&amp;logo=windows&amp;logoColor=white" alt="Windows"/>
 
-### 🔴 Offensive Security Tools
-
-<img src="https://img.shields.io/badge/Nmap-004170?style=for-the-badge" alt="Nmap"/>
-<img src="https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge" alt="Metasploit"/>
-<img src="https://img.shields.io/badge/Frida-EF3E42?style=for-the-badge" alt="Frida"/>
-<img src="https://img.shields.io/badge/ADB-3DDC84?style=for-the-badge&amp;logo=android&amp;logoColor=white" alt="ADB"/>
-
-### 🔵 Defensive Security Tools
-
-<img src="https://img.shields.io/badge/Splunk-000000?style=for-the-badge&amp;logo=splunk&amp;logoColor=white" alt="Splunk"/>
-<img src="https://img.shields.io/badge/Wazuh-005571?style=for-the-badge&amp;logo=wazuh&amp;logoColor=white" alt="Wazuh"/>
-
-### 💻 Programming & Development
+### 💻 Programming &amp; Development
 
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Python"/>
 <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&amp;logo=openjdk&amp;logoColor=white" alt="Java"/>
