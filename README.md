@@ -2,23 +2,17 @@
 <!--          PROFILE BANNER                -->
 <!-- ======================================= -->
 
+
 <div align="center">
 
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" />
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0D1117,100:008F39&amp;height=220&amp;section=header&amp;text=Akhil%20C&amp;fontSize=50&amp;fontColor=39FF88&amp;animation=fadeIn&amp;fontAlignY=38&amp;desc=Cybersecurity%20%7C%20Offensive%20%26%20Defensive%20Security&amp;descAlignY=58&amp;descSize=17" width="100%" alt="Akhil C - Cybersecurity"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=20&amp;pause=1000&amp;color=39FF88&amp;center=true&amp;vCenter=true&amp;width=750&amp;lines=Cybersecurity+Enthusiast;Offensive+%26+Defensive+Security;Ethical+Hacking+%7C+Penetration+Testing;SIEM+%7C+Threat+Detection+%7C+Security+Monitoring;Learn.+Analyse.+Detect.+Defend." alt="Typing SVG" />
+<h1 align="center">Hi, I'm Akhil C 👋</h1>
 
-<br/>
-
-<img src="https://komarev.com/ghpvc/?username=akhilc-30&amp;label=PROFILE%20VIEWS&amp;color=008f39&amp;style=flat-square" alt="Profile Views" />
-
-<br/><br/>
-
-<a href="https://github.com/akhilc-30">
-<img src="https://img.shields.io/badge/GitHub-akhilc--30-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub"/>
-</a>
+<h3 align="center">Cybersecurity Enthusiast | Offensive &amp; Defensive Security</h3>
 
 </div>
+
 
 ---
 
