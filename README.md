@@ -112,6 +112,42 @@ My interests cover both offensive and defensive security, from penetration testi
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub"/>
 
 ---
+🛠️ Security Toolkit · Learning & Practice
+
+<div align="center">🔴 OFFENSIVE SECURITY · PENETRATION TESTING
+
+<br/><img src="https://img.shields.io/badge/KALI_LINUX-557C94?style=for-the-badge&logo=kalilinux&logoColor=white" />
+&nbsp;
+<img src="https://img.shields.io/badge/BURP_SUITE-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white" /><br/><br/>
+
+<img src="https://img.shields.io/badge/NMAP-004170?style=for-the-badge&logoColor=white" /><br/><br/>
+
+<img src="https://img.shields.io/badge/METASPLOIT-2596CD?style=for-the-badge&logoColor=white" /><br/><br/>
+
+<img src="https://img.shields.io/badge/WIRESHARK-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" /><br/><br/><br/>
+
+🔵 DEFENSIVE SECURITY · SIEM & MONITORING
+
+<br/><img src="https://img.shields.io/badge/WAZUH-005571?style=for-the-badge&logoColor=white" />
+&nbsp;
+<img src="https://img.shields.io/badge/SPLUNK-000000?style=for-the-badge&logo=splunk&logoColor=white" /><br/><br/><br/>
+
+🧪 SECURITY LABS · PRACTICAL TRAINING
+
+<br/><img src="https://img.shields.io/badge/METASPLOITABLE-2596CD?style=for-the-badge&logoColor=white" /><br/><br/>
+
+<img src="https://img.shields.io/badge/TRYHACKME-212C42?style=for-the-badge&logo=tryhackme&logoColor=white" />
+&nbsp;
+<img src="https://img.shields.io/badge/HACK_THE_BOX-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black" /><br/><br/>
+
+<img src="https://img.shields.io/badge/PORTSWIGGER_ACADEMY-FF6633?style=for-the-badge&logo=portswigger&logoColor=white" /><br/><br/>
+
+<img src="https://img.shields.io/badge/VULNHUB-008F39?style=for-the-badge&logoColor=white" /><br/><br/>
+
+<p align="center">
+Hands-on practice with intentionally vulnerable virtual machines,
+Android applications and cybersecurity labs for authorized security testing.
+</p></div>
 
 ## 📂 Projects & Hands-on Practice
 
